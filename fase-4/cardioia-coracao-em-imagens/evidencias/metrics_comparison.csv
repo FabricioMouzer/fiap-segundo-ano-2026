@@ -1,0 +1,3 @@
+Modelo,Arquitetura,Acuracia,Precisao,Recall,F1_Score,ROC_AUC,Melhor_Epoca,Tempo_Treino_s,Params_Total,Params_Treinaveis
+CNN Simples (Do Zero),simple_cardio_cnn,0.6238,0.6413,0.5619,0.599,0.6837,12,203.81,97938,97938
+ResNet18 (Transfer Learning),resnet18_transfer,0.7524,0.7477,0.7619,0.7547,0.8268,3,166.31,11177538,8394754

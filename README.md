@@ -12,6 +12,7 @@ Repositório acadêmico central do ecossistema **CardioIA**, reunindo os estudos
   - [Fase 1 — Batimentos de Dados (`fase-1/cardioia-batimentos-de-dados`)](#fase-1--batimentos-de-dados)
   - [Fase 2 — Diagnóstico Automatizado (`fase-2/cardioia-diagnostico-automatizado`)](#fase-2--diagnóstico-automatizado)
   - [Fase 3 — Monitoramento Contínuo com IoT (`fase-3/CardioIA-Fase3-Monitoramento-IoT`)](#fase-3--monitoramento-contínuo-com-iot)
+  - [Fase 4 — Coração em Imagens (`fase-4/cardioia-coracao-em-imagens`)](#fase-4--coração-em-imagens)
 - [Organização do Repositório](#organização-do-repositório)
 - [Padrão Acadêmico e Governança](#padrão-acadêmico-e-governança)
 
@@ -37,6 +38,7 @@ O **CardioIA** simula a evolução modular de uma plataforma inteligente voltada
 | **Fase 1** | CardioIA — Batimentos de Dados | [`fase-1/cardioia-batimentos-de-dados/`](fase-1/cardioia-batimentos-de-dados/) | Concluída e validada |
 | **Fase 2** | CardioIA — Diagnóstico Automatizado | [`fase-2/cardioia-diagnostico-automatizado/`](fase-2/cardioia-diagnostico-automatizado/) | Concluída e validada (19 testes aprovados) |
 | **Fase 3** | CardioIA — Monitoramento Contínuo com IoT | [`fase-3/CardioIA-Fase3-Monitoramento-IoT/`](fase-3/CardioIA-Fase3-Monitoramento-IoT/) | Concluída e integrada ([repositório espelho com 41 commits](https://github.com/FabricioMouzer/CardioIA-Fase3-Monitoramento-IoT)) |
+| **Fase 4** | CardioIA — Coração em Imagens (Visão Computacional) | [`fase-4/cardioia-coracao-em-imagens/`](fase-4/cardioia-coracao-em-imagens/) | Concluída e validada (`ResNet18` ROC-AUC `0,827`, Flask, 12 testes aprovados) |
 
 ---
 
@@ -67,6 +69,15 @@ Protótipo de dispositivo vestível cardiológico com computação de borda (Edg
 - **Acesso direto neste repositório:** [`fase-3/CardioIA-Fase3-Monitoramento-IoT/`](fase-3/CardioIA-Fase3-Monitoramento-IoT/).
 - **Repositório espelho (histórico completo da equipe):** [`https://github.com/FabricioMouzer/CardioIA-Fase3-Monitoramento-IoT`](https://github.com/FabricioMouzer/CardioIA-Fase3-Monitoramento-IoT) — mantido como espelho e backup oficial onde constam os **41 commits detalhados** de desenvolvimento e auditoria de todas as etapas pela equipe.
 
+### Fase 4 — Coração em Imagens
+
+Assistente Cardiológico Virtual baseado em Visão Computacional para triagem simulada de **Cardiomegalia** em radiografias torácicas (`ChestMNIST 224×224`, derivado do NIH ChestX-ray14):
+
+- **Pré-processamento sem data leakage:** subconjunto balanceado de 1.400 imagens (`train=980`, `val=210`, `test=210`) em `224×224` RGB, normalização ImageNet, suporte opcional a CLAHE e Data Augmentation clínico sem flip horizontal.
+- **Comparação de modelos (PyTorch):** `SimpleCardioCNN` do zero (`62,4%` acurácia, ROC-AUC `0,684`) vs. Transfer Learning com `ResNet18` (`75,2%` acurácia, `76,2%` recall, `75,5%` F1, ROC-AUC `0,827`).
+- **Protótipo Web e Reprodutibilidade:** interface clínica interativa em Flask (`app/app.py`), dois notebooks compatíveis com Google Colab executados com outputs salvos e `12/12` testes automatizados aprovados (`pytest`).
+- **Acesso direto:** [`fase-4/cardioia-coracao-em-imagens/`](fase-4/cardioia-coracao-em-imagens/).
+
 ---
 
 ## Organização do Repositório
@@ -74,6 +85,7 @@ Protótipo de dispositivo vestível cardiológico com computação de borda (Edg
 - [`fase-1/`](fase-1/): Batimentos de Dados — construção da base multimodal sintética e governança em IA;
 - [`fase-2/`](fase-2/cardioia-diagnostico-automatizado/): Diagnóstico Automatizado — extrator de sintomas, TF-IDF e classificadores supervisionados;
 - [`fase-3/`](fase-3/CardioIA-Fase3-Monitoramento-IoT/): Monitoramento Contínuo com IoT — ESP32 no Wokwi, buffer offline FIFO, MQTT e dashboard Node-RED;
+- [`fase-4/`](fase-4/cardioia-coracao-em-imagens/): Coração em Imagens — Visão Computacional com CNN do zero vs. ResNet18, notebooks Colab e protótipo web Flask;
 - `challenge/`: reservado para projetos Challenge;
 - `global-solution/`: reservado para Global Solution e documentação relacionada.
 

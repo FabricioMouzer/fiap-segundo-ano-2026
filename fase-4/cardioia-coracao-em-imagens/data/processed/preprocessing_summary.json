@@ -1,0 +1,37 @@
+{
+  "dataset": "ChestMNIST (NIH ChestX-ray14) — size=224",
+  "image_size": 224,
+  "channels": 3,
+  "total_images": 1400,
+  "splits": {
+    "train": {
+      "total": 980,
+      "proportion_of_dataset": 0.7,
+      "normal": 490,
+      "cardiomegalia": 490,
+      "balance_ratio": 0.5
+    },
+    "val": {
+      "total": 210,
+      "proportion_of_dataset": 0.15,
+      "normal": 105,
+      "cardiomegalia": 105,
+      "balance_ratio": 0.5
+    },
+    "test": {
+      "total": 210,
+      "proportion_of_dataset": 0.15,
+      "normal": 105,
+      "cardiomegalia": 105,
+      "balance_ratio": 0.5
+    }
+  },
+  "leakage_check": {
+    "passed": true,
+    "total_images": 1400,
+    "unique_sha256": 1400,
+    "overlap_train_val": 0,
+    "overlap_train_test": 0,
+    "overlap_val_test": 0
+  }
+}

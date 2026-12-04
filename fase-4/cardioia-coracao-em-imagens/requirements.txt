@@ -1,0 +1,15 @@
+torch
+torchvision
+medmnist
+pillow
+opencv-python-headless
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+nbconvert
+ipykernel
+flask
+pytest

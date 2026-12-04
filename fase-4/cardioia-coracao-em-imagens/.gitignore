@@ -1,0 +1,35 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache e bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dados brutos pesados (3,71 GB do Zenodo) — data/processed/ (~40 MB) é versionado!
+data/raw/
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Permite versionar exclusivamente o melhor modelo final (< 50 MB)
+!artifacts/best_model.pth
+
+# Caches de bibliotecas
+.medmnist/
+.cache/
+.matplotlib/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
