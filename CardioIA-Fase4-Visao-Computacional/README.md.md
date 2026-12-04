@@ -48,7 +48,7 @@ CardioIA-Fase4-Visao-Computacional/
 
 Por ultrapassar o limite de 100 MB por arquivo do GitHub, o modelo vencedor salvo (`melhor_modelo_ecg.keras`) está hospedado externamente no Google Drive (e ignorado no `.gitignore`):
 
-* **Modelo VGG16 (Transfer Learning + Fine-Tuning):** `[]`
+* **Modelo VGG16 (Transfer Learning + Fine-Tuning):** `[https://drive.google.com/drive/folders/1RniMMh7w61rudtIWC_HiPDqRs-5m3yWl?usp=drive_link]`
 
 ## Parte 1 — Pré-processamento e Organização das Imagens
 
