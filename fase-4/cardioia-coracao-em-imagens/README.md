@@ -141,11 +141,11 @@ fase-4/cardioia-coracao-em-imagens/
 - **Limitações técnicas:** o subconjunto de 1.400 imagens em resolução `224×224` é adequado para demonstração acadêmica e execução em CPU, mas não captura a resolução diagnóstica de radiografias DICOM originais (`1024×1024+`) nem substitui validação clínica multicêntrica. Além disso, os rótulos do NIH são minerados por NLP e podem apresentar ruído ou comorbidades concomitantes.
 - **Supervisão humana obrigatória:** a presença de `25` falsos negativos e `27` falsos positivos no conjunto de teste evidencia que sistemas de IA em saúde devem operar exclusivamente como apoio à triagem sob supervisão médica rigorosa.
 
-## Equipe
+## Equipe e Divisão de Tarefas
 
-| Integrante | RM |
-|---|---|
-| Fabrício Mouzer Brito | RM566777 |
-| Enzo Nunes Castanheira Gloria da Silva | RM567599 |
-| Larissa Nunes Moreira Reis | RM568280 |
-| Gabriel Rapozo Guimarães Soares | RM568480 |
+| Integrante | RM | Responsabilidades na Fase 4 |
+|---|---|---|
+| **Fabrício Mouzer Brito** | RM566777 | Arquitetura geral, seleção do dataset `ChestMNIST (224×224)` / NIH, pipeline de pré-processamento sem *data leakage* (`src/preprocessing.py`) e integração do repositório. |
+| **Enzo Nunes Castanheira Gloria da Silva** | RM567599 | Implementação e treinamento comparativo dos modelos em PyTorch (`SimpleCardioCNN` e `ResNet18` via Transfer Learning em `src/models.py` e `src/train_and_eval.py`). |
+| **Larissa Nunes Moreira Reis** | RM568280 | Desenvolvimento dos notebooks compatíveis com Google Colab (`01_preprocessamento_imagens.ipynb` e `02_classificacao_cnn_transfer_learning.ipynb`), avaliação de métricas/Curva ROC e evidências visuais. |
+| **Gabriel Rapozo Guimarães Soares** | RM568480 | Protótipo web clínico em Flask (`app/app.py`), suíte de testes automatizados (`tests/`), relatório técnico (`docs/relatorio_preprocessamento.md`) e revisão de governança/ética. |
