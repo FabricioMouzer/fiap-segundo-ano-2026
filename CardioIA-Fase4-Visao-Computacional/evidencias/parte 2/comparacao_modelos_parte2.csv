@@ -1,3 +1,0 @@
-modelo,acuracia,precisao_macro,recall_macro,f1_macro,f1_weighted
-CNN_Simples_Zero,0.2973,0.0743,0.25,0.1146,0.1363
-VGG16_Transfer_Learning,0.7027,0.6493,0.6649,0.6042,0.7334
