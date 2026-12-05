@@ -3,6 +3,7 @@
 Protótipo de **Assistente Cardiológico Virtual** desenvolvido no contexto do projeto integrador **CardioIA (FIAP)**, aplicando técnicas de **Visão Computacional** e **Redes Neurais Convolucionais (CNNs)** para pré-processamento, classificação e apresentação interpretável de imagens médicas simuladas de Eletrocardiograma (ECG).
 
 > **Aviso de uso responsável:** Este projeto tem finalidade estritamente acadêmica e demonstrativa. Os resultados gerados pelo modelo são simulados e **não substituem laudo, diagnóstico ou conduta médica**.
+> **Link Github:** https://github.com/FabricioMouzer/fiap-segundo-ano-2026/tree/main
 
 ## Equipe e Divisão de Tarefas
 
